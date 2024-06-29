@@ -1,6 +1,6 @@
 # csp-adapter-symphony
 
-A [csp](https://github.com/point72/csp) adapter for [perspective](https://github.com/finos/perspective)
+A [csp](https://github.com/point72/csp) adapter for [symphony](https://symphony.com)
 
 ## Get Started
 
