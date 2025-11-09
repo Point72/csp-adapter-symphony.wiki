@@ -2,8 +2,8 @@
 
 `SymphonyAdapterConfig` requires:
 
-- `app_token`: App Token
-- `bot_token`: OAuth Bot Token
+*   `app_token`: App Token
+*   `bot_token`: OAuth Bot Token
 
 An SSL context can be provided optionally in the `ssl` argument.
 
@@ -14,10 +14,10 @@ See [Setup](Setup) for more information.
 `SlackAdapterManager` takes a single argument `config`, an instance of `SlackAdapterConfig`.
 It provides two methods:
 
-- `subscribe() -> ts[[SlackMessage]]`: Subscribe to messages (`SlackMessage`) from channels in which the Bot is present, and DMs
-- `publish(ts[SlackMessage])`: Publish messages (`SlackMessage`)
+*   `subscribe() -> ts[[SlackMessage]]`: Subscribe to messages (`SlackMessage`) from channels in which the Bot is present, and DMs
+*   `publish(ts[SlackMessage])`: Publish messages (`SlackMessage`)
 
-> [!NOTE]
+> \[!NOTE]
 >
 > `subscribe` returns a list of `SlackMessage`, but `publish` takes an individual `SlackMessage`.
 > This is for API symmetry with the [csp-adapter-symphony](https://github.com/point72/csp-adapter-symphony).
